@@ -6,13 +6,13 @@ osu_miseq_2017 is the project to pipeline the miseq 300 DNA barcoding data.
 
 It includes scripts that wraps other programs to assist our data analysis. It consists of 3 major parts:
 **1) Preprocessing reads**
-This part runs:\n
-A) Fastqc on raw reads.\n
-B) trimming with trimmomatic.\n 
-C) fastqc on trimmed reads.\n
-D) grouping trimmed reads according to their DNA barcode.\n 
-E) Convert fastqc to fasta.\n
-F) Combines all reads per sample.\n
+This part runs:<br />
+A) Fastqc on raw reads.
+B) trimming with trimmomatic. 
+C) fastqc on trimmed reads.
+D) grouping trimmed reads according to their DNA barcode. 
+E) Convert fastqc to fasta.
+F) Combines all reads per sample.
 
 **2) Usearch/Vsearch generating OTU table**
 
